@@ -68,7 +68,7 @@ b.d{font-weight:800}
 .msg.c .bub{background:var(--blue);color:#fff;border-bottom-right-radius:10px}
 .msg.m .bub{background:var(--paper);color:var(--ink);border-bottom-left-radius:10px}
 .msg.hid{display:none}
-#c2{left:830px;top:128px;width:1010px;height:800px;overflow:hidden;-webkit-mask:linear-gradient(transparent 0,#000 13px);mask:linear-gradient(transparent 0,#000 13px)}
+#c2{left:830px;top:112px;width:1010px;height:800px;overflow:hidden;-webkit-mask:linear-gradient(transparent 0,#000 13px);mask:linear-gradient(transparent 0,#000 13px)}
 #c2.free{-webkit-mask:none;mask:none}
 #c2 .log{transform-origin:100% 0;gap:22px;padding:6px 6px 0 100px}
 #c2 .bub{font-size:46px;padding:24px 38px 27px;border-radius:40px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
@@ -78,6 +78,10 @@ b.d{font-weight:800}
 .dots i+i{left:76px;bottom:38px;animation-delay:.14s}.dots i+i+i{left:116px;bottom:50px;background:var(--red);animation-delay:.28s}
 @keyframes hop{0%,60%,100%{transform:none}30%{transform:translateY(-13px)}}
 #calls{right:1150px;top:92px;width:700px}
+#ord2{left:150px;top:640px;width:430px;padding:30px 30px 34px;background:var(--paper);color:var(--ink);text-align:center;transform:rotate(-3.2deg);border-top:22px solid var(--red);filter:drop-shadow(0 26px 26px rgba(0,0,0,.55));clip-path:polygon(0 0,100% 0,100% 96%,95% 100%,90% 96%,85% 100%,80% 96%,75% 100%,70% 96%,65% 100%,60% 96%,55% 100%,50% 96%,45% 100%,40% 96%,35% 100%,30% 96%,25% 100%,20% 96%,15% 100%,10% 96%,5% 100%,0 96%)}
+#ord2 b{display:block;font-size:62px;font-weight:900;letter-spacing:-.025em;line-height:1.1}
+#ord2 span{display:block;font-size:50px;font-weight:600;line-height:1.2;color:var(--blue)}
+#only2{left:680px;width:1160px;top:852px;text-align:right;font-size:46px;font-weight:600;line-height:1.2;color:#ffe9c9;text-shadow:0 2px 14px rgba(30,5,0,.9)}
 .call{position:relative;height:128px;font-size:82px;font-weight:800;letter-spacing:-.02em;line-height:128px;white-space:nowrap;text-align:right}
 .call span{position:absolute;right:0;top:0}
 .call .dim{color:rgba(255,190,160,.20)}
@@ -114,6 +118,8 @@ b.d{font-weight:800}
 #sug .hd{display:flex;align-items:center;gap:20px;font-size:44px;font-weight:800;height:84px;margin-bottom:14px}
 #sug .hd .mark{position:relative;width:88px;height:88px}
 #sug .bx{border:4px dashed rgba(255,255,255,.85);border-radius:36px 10px 36px 36px;background:rgba(0,40,64,.78);padding:22px 36px 26px;font-size:42px;font-weight:500;line-height:1.26;margin-bottom:16px;transform-origin:100% 0}
+#sug .fr{background:#ffc957;border-color:#ffc957;color:var(--ink);border-radius:54px 14px 54px 54px}#sug .bx.fr b{color:#b3121f}
+#sug .fo{background:var(--paper);border:0;border-inline-start:14px solid var(--blue);border-radius:4px;color:var(--ink);font-weight:400}#sug .bx.fo b{color:var(--blue)}
 #sug .bx b{display:block;font-size:46px;font-weight:900;letter-spacing:-.015em;color:#ffc957;margin-bottom:6px}
 
 /* ---------- 4 ---------- */
@@ -301,6 +307,18 @@ button:focus-visible{outline:6px solid #ffc957;outline-offset:6px}
 
 section{overflow:hidden}
 
+/* 11: two halves of one domino tile */
+#n11{background:#01060a}
+#e11b{left:0}#e11r{left:960px;background-position:100% 0}
+#e11p{left:1050px;top:90px;width:780px;height:780px;border-radius:50%;background:radial-gradient(circle at 60% 78%,#b01526,#8d0d1d 70%);box-shadow:inset 0 26px 40px rgba(50,0,8,.55),inset 0 -8px 14px rgba(255,150,150,.25)}
+#e11m{width:430px;height:430px;left:265px;top:170px}
+#e11d{left:90px;top:610px;width:780px;text-align:center;font-size:150px;font-weight:900;letter-spacing:-.03em;line-height:1}
+#e11y{left:1050px;top:290px;width:780px;text-align:center;font-size:330px;font-weight:900;letter-spacing:-.045em;line-height:1}
+#e11s{left:380px;top:318px;width:1160px;padding:34px 0 48px;text-align:center;font-size:250px;font-weight:900;letter-spacing:-.045em;line-height:1;color:var(--red);background:linear-gradient(178deg,#fffefb,#f4efe7 60%,#e2dacd);border-radius:56px;transform:rotate(-3deg);box-shadow:inset 0 5px 3px #fff,inset 0 -12px 18px rgba(120,100,80,.25),0 50px 70px rgba(0,0,0,.55)}
+#e11g{left:0;width:1920px;top:756px;text-align:center;font-size:120px;font-weight:900;letter-spacing:-.03em;line-height:1.1;text-shadow:0 8px 40px rgba(0,10,20,.6)}
+#e11c i{position:absolute;border-radius:50%}
+.tx7{text-wrap:balance}
+
 </style>
 </head>
 <body>
@@ -340,6 +358,8 @@ section{overflow:hidden}
 <section id="s2">
   <div id="oven" class="abs"></div><div id="tint" class="abs"></div><div id="shade" class="abs"></div><div id="cold" class="abs"></div>
   <div id="calls" class="abs"></div>
+  <div id="ord2" class="abs"><b>הזמנה מהיום</b><span>סניף רמלה</span></div>
+  <p id="only2" class="abs">לא מצאה את ההזמנה? רק אז היא שואלת טלפון וסניף.</p>
   <div class="tag" style="right:80px;top:48px">שיחה לדוגמה</div>
   <div id="c2" class="chat"></div>
 </section>
@@ -361,16 +381,15 @@ section{overflow:hidden}
   <div id="ring" class="abs"><i></i></div>
   <h2 id="h3s" class="abs"><div>סיכום מלא</div><div>של השיחה</div><div>מגיע אליכם</div><div>בכל העברה.</div></h2>
   <h2 id="h3g" class="abs"><div>היא גם</div><div>עוזרת לכם</div><div>לנסח</div><div>תשובה.</div></h2>
-  <h2 id="h3" class="abs"><div>הלקוח</div><div>כבר סיפר.</div><div>לא צריך</div><div>לשאול שוב.</div></h2>
   <div id="tick" class="abs"><div class="in">
     <div class="l">נושא:</div><div class="t">מוצר חסר</div><hr>
-    <div class="l">סיכום:</div><div class="s">ללקוח חסרו שני דיפ שום בהזמנה מסניף רמלה. נמסרו טלפון וסניף.</div><hr>
+    <div class="l">סיכום:</div><div class="s">ללקוח חסרו שני דיפ שום בהזמנה מהיום, מסניף רמלה.</div><hr>
     <div class="l">תגיות:</div><div class="g">מוצר חסר, רמלה</div>
   </div></div>
   <div id="slab" class="abs off"></div><div id="carry" class="mark"></div>
   <div id="sug" class="abs"><div class="hd"><div class="mark"></div><div>Domi מציעה תשובה</div></div>
-    <div class="bx"><b>בסגנון חברי</b><span id="sx">היי, אני [שם הנציג] 😊 ראיתי שחסרו לך שני דיפ שום. הטיפול בזה כבר אצלי.</span></div>
-    <div class="bx"><b>בסגנון רשמי</b><span>שלום, שמי [שם הנציג]. ראיתי שבהזמנה חסרו שני דיפ שום. הנושא בטיפול שלי.</span></div>
+    <div class="bx fr"><b>חברי</b><span id="sx">היי, כאן [שם הנציג] 😊 פיצה בלי דיפ שום? לא אצלנו! כבר מסדרים את זה.</span></div>
+    <div class="bx fo"><b>רשמי</b><span>שלום, שמי [שם הנציג]. אנו מתנצלים על החוסר בהזמנה. הפנייה נמצאת בטיפול.</span></div>
     <div class="bx"><b>מתוך מאגר המידע</b><span>זיכוי שאושר חוזר לאמצעי התשלום תוך 7 ימי עסקים.</span></div></div>
   <div class="tag" style="left:92px;top:34px">דוגמה</div>
 </section>
@@ -408,6 +427,14 @@ section{overflow:hidden}
   <div id="shot" class="gift"><div class="obj"><i class="c" style="right:18px;top:20px;width:120px"></i><i style="left:74px;top:66px;width:190px;height:56px"></i><i class="c" style="right:18px;top:136px;width:150px"></i><div class="mark"></div></div><p>צילום של השיחה</p></div>
   <div id="note" class="gift"><div class="obj"><svg viewBox="0 0 330 214" fill="none" stroke="#1d5f88" stroke-width="7" stroke-linecap="round"><path d="M292 74c-16-13-24 12-40 1s-26 11-42 0-25 12-41 1-25 11-41 0-24 10-38 1"/><path d="M292 118c-14-11-24 11-39 1s-24 12-41 0-24 11-39 1-26 10-40 1-22 9-36 0-20 8-32 0"/><path d="M292 162c-15-12-25 11-40 0s-26 12-42 1-24 9-34 1"/><path d="M52 150l16 18 34-42" stroke="#e31837" stroke-width="11"/></svg></div><p>מה היה צריך לקרות</p></div>
   <div id="lid" class="abs"><div id="lidin"><div style="font-size:124px;line-height:1.2">כל טעות שתמצאו</div><div style="font-size:150px;line-height:1.12">עושה אותה</div><div style="font-size:196px;line-height:1.05;color:var(--red)">טובה יותר.</div></div></div>
+</section>
+
+<section id="n11">
+  <div id="e11b" class="half"></div><div id="e11r" class="half"></div>
+  <div id="e11p" class="abs"></div><div id="e11m" class="mark"></div><div id="e11d" class="abs">Domi</div><div id="e11y" class="abs">אתם</div>
+  <div id="e11c"></div>
+  <div id="e11s" class="abs">צוות אחד.</div>
+  <p id="e11g" class="abs">יוצאים לדרך! 🍕</p>
 </section>
 <div id="track" class="abs"></div>
 <div id="flash" class="abs"></div>
@@ -485,15 +512,15 @@ const S1={n:3,set(b){show(bx,b>0);bx.style.opacity=b===1?.62:'';show($('#hello')
  }};
 
 /* ---------- chat ---------- */
-const CH=[['c','חסר לי דיפ'],['m','אני מצטערת על החוויה 🙏🏻 איזה דיפ היה חסר, וכמה?'],['c','דיפ שום, שניים'],['m','תודה 🙏🏻 על איזה מספר טלפון בוצעה ההזמנה, ומאיזה סניף?'],['c','\u2066050-0000000\u2069, רמלה'],['m','אני מעבירה אותך לנציג שימשיך איתך מכאן 🙏🏻 כל מה שכתבת כבר אצלו, כך שאין צורך לחזור על הפרטים.']];
+const CH=[['c','חסר לי דיפ'],['m','אני מצטערת על החוויה 🙏🏻 איזה דיפ היה חסר, וכמה?'],['c','דיפ שום, שניים'],['m','אני מעבירה אותך לנציג שימשיך איתך מכאן 🙏🏻 כל מה שכתבת כבר אצלו, כך שאין צורך לחזור על הפרטים.']];
 const mkChat=(root,ty)=>{root.innerHTML='<div class="log">'+CH.map(([w])=>`<div class="msg ${w}"><div class="bub"><span></span></div>${w==='m'?'<div class="mark"></div>'+(ty?'<div class="dots"><i></i><i></i><i></i></div>':''):''}</div>`).join('')+'</div>';$$('.msg',root).forEach((m,i)=>{const s=$('.bub span',m);s.textContent=CH[i][1];if(ty)split(s);});};
 mkChat($('#c2'),true);mkChat($('#c3'),false);
-const CALLS=['מתנצלת','שואלת רק מה שחסר','אוספת את הפרטים','מסכמת ומעבירה'];
+const CALLS=['מזהה את ההזמנה','מתנצלת','שואלת רק מה שחסר','מסכמת ומעבירה'];
 $('#calls').innerHTML=CALLS.map(t=>`<div class="call"><span class="dim">${t}</span><span class="hot">${t}</span></div>`).join('');
 const c2=$('#c2'),log2=$('.log',c2),m2=$$('.msg',c2),hot=$$('.call .hot');
 const shift=n=>{const e=m2[n-1],o=c2.clientHeight-(e.offsetTop+e.offsetHeight)-14;if(o>=0)return 0;const f=m2.find(m=>m.offsetTop>=-o+4)||e;return 14-f.offsetTop;};
 const Z0='translateY(18px) scale(1.7)';
-const S2={vis:[1,2,4,6],lit:[0,2,3,4],n:4,set(b){const v=this.vis[b];m2.forEach((m,i)=>m.classList.toggle('hid',i>=v));const y=shift(v);log2.style.transform=b?`translateY(${y}px)`:Z0;c2.classList.toggle('free',y===0);hot.forEach((h,i)=>show(h,i<this.lit[b]));$('#cold').style.opacity=[.46,.28,.12,0][b];setTrack(2,true,false);},
+const S2={vis:[1,2,4,4],lit:[1,3,4,4],n:4,set(b){show($('#only2'),b===3);const v=this.vis[b];m2.forEach((m,i)=>m.classList.toggle('hid',i>=v));const y=shift(v);log2.style.transform=b?`translateY(${y}px)`:Z0;c2.classList.toggle('free',y===0);hot.forEach((h,i)=>show(h,i<this.lit[b]));$('#cold').style.opacity=[.46,.28,.12,0][b];setTrack(2,true,false);},
  play(b,ent){const v0=b?this.vis[b-1]:0,v1=this.vis[b];let t=ent?1100:120;const lights=(i,d)=>A(hot[i],[{opacity:0,filter:'blur(14px) brightness(3)'},{opacity:1,filter:'blur(0px) brightness(1.7)',offset:.35},{opacity:1,filter:'none'}],1100,d);
   if(b)A($('#cold'),[{opacity:[.46,.28,.12,0][b-1]},{opacity:[.46,.28,.12,0][b]}],2200,300,'linear');
   if(b===1)A(log2,[{transform:Z0},{transform:'none'}],800,60,IO);let y=v0?shift(v0):0;const marks=[];
@@ -501,9 +528,10 @@ const S2={vis:[1,2,4,6],lit:[0,2,3,4],n:4,set(b){const v=this.vis[b];m2.forEach(
    if(me){A($('.mark',m),[{opacity:0,transform:'scale(0) rotate(-60deg)'},{opacity:1,transform:'none'}],600,t,BACK);const d=$('.dots',m);A(d,[{opacity:0,transform:'translateY(20px) scale(.8)'},{opacity:1,transform:'none',offset:.2},{opacity:1,transform:'none',offset:.96},{opacity:0,transform:'none'}],1150,t);if(ny!==y)marks.push([t,y,ny]);t+=1130;}
    else if(ny!==y)marks.push([t,y,ny]);y=ny;
    A(bub,[{opacity:0,transform:'translateY(26px) scale(.94)'},{opacity:1,transform:'none'}],480,t).effect.target.style.transformOrigin=me?'0 100%':'100% 100%';
-   const t0=t+220,e=type($('span',bub),t0,me?(i===5?27:33):62);
-   if(i===1){lights(0,t0+500);lights(1,t0+21*33+250);}if(i===3)lights(2,t0+900);if(i===5)lights(3,t0+700);
+   const t0=t+220,e=type($('span',bub),t0,me?(i===3?27:33):62);
+   if(i===0){A($('#ord2'),[{opacity:0,transform:'translate(-60px,-420px) rotate(-16deg)',easing:'cubic-bezier(.5,0,.9,.6)'},{opacity:1,transform:'rotate(-1deg)',offset:.62},{opacity:1,transform:'rotate(-5deg)',offset:.8},{opacity:1,transform:'rotate(-3.2deg)'}],900,e+250,'linear');lights(0,e+800);}if(i===1){lights(1,t0+500);lights(2,t0+21*33+250);}if(i===3)lights(3,t0+700);
    t=e+520;}
+  if(b===3)pop($('#only2'),150,30,900);
   if(marks.length){const T=t;const kf=[{transform:`translateY(${marks[0][1]}px)`,offset:0}];for(const [s,a,z] of marks){kf.push({transform:`translateY(${a}px)`,offset:s/T,easing:OUT},{transform:`translateY(${z}px)`,offset:Math.min(1,(s+650)/T)});}A(log2,kf,T,0,'linear');}
  }};
 
@@ -512,7 +540,7 @@ split($('#sx'));
 const c3=$('#c3'),m3=$$('.msg',c3),tick=$('#tick'),slab=$('#slab'),carry=$('#carry');
 slab.innerHTML=CH.map(([w],i)=>'<i class="'+w+'" style="top:'+(i*23)+'px"></i>').join('');const bars=$$('i',slab);
 const bxs=$$('#sug .bx'),bxIn=(i,d)=>A(bxs[i],[{opacity:0,transform:'translateX(-420px) scale(.86)'},{opacity:1,transform:'none'}],760,d,BACK);
-const S3={n:6,set(b){show(c3,b===0);show($('#h3s'),b===1);show($('#h3'),b===2);show($('#h3g'),b>2);bxs.forEach((e,i)=>show(e,b>=3+i));show(tick,b===1||b===2);show(carry,b===1||b===2);show(slab,false);show($('#sug'),b>2);show($('#s3 .tag'),b>0);tick.style.transform=b===1||b===2?'translateY(96px) rotate(-1.6deg)':'none';setTrack(3,true,false);},
+const S3={n:5,set(b){show(c3,b===0);show($('#h3s'),b===1);show($('#h3g'),b>1);bxs.forEach((e,i)=>show(e,b>=2+i));show(tick,b===1);show(carry,b===1);show(slab,false);show($('#sug'),b>1);show($('#s3 .tag'),b>0);tick.style.transform=b===1?'translateY(96px) rotate(-1.6deg)':'none';setTrack(3,true,false);},
  play(b,ent){
   if(b===0&&ent){A($('#red'),[{transform:'translateX(960px)'},{transform:'none'}],760,0,IO);A($('#blu'),[{transform:'translateX(-960px)'},{transform:'none'}],760,0,IO);
    A(stage.querySelector('#s3'),[{transform:'none'},{transform:'scale(1.012)',offset:.3},{transform:'none'}],320,740,'ease-out');
@@ -522,7 +550,7 @@ const S3={n:6,set(b){show(c3,b===0);show($('#h3s'),b===1);show($('#h3'),b===2);s
    m3.forEach((m,i)=>{const d=i*G;A(m,[{transform:'none',opacity:1,easing:'cubic-bezier(.7,0,1,.6)'},{transform:'rotateX(-86deg)',opacity:1,offset:.9},{transform:'rotateX(-91deg)',opacity:0}],T,d).onfinish=()=>{m.style.visibility='hidden';};
     const w=m.offsetWidth/760,dx=1010+m.offsetLeft+m.offsetWidth/2-1066-380,dy=64+m.offsetTop+m.offsetHeight-20-744-i*23;
     A(bars[i],[{opacity:0,transform:`translate(${dx}px,${dy}px) scale(${w},.5)`},{opacity:1,transform:`translate(${dx}px,${dy}px) scale(${w},1)`,offset:.12,easing:'cubic-bezier(.5,0,.9,.6)'},{opacity:1,transform:'translate(0,0) scale(1,1)',offset:.8},{opacity:1,transform:'translate(0,-7px) scale(1,1)',offset:.89},{opacity:1,transform:'translate(0,0) scale(1,1)'}],560,d+T-40,'linear');});
-   const fly=5*G+T+560,F=820,land=fly+F-150;
+   const fly=(CH.length-1)*G+T+560,F=820,land=fly+F-150;
    show(slab,true);
    A(slab,[{opacity:1,transform:'translate(0,0)',easing:'cubic-bezier(.5,0,.8,.5)'},{opacity:1,transform:'translate(40px,-14px) rotate(1deg)',offset:.14,easing:'cubic-bezier(.6,0,.7,.7)'},{opacity:1,transform:'translate(-500px,-330px) rotate(-9deg) scale(1.1)',offset:.56,easing:'cubic-bezier(.3,.3,.4,1)'},{opacity:1,transform:'translate(-974px,-566px) rotate(-1.6deg) scale(1,.5)',offset:.94},{opacity:0,transform:'translate(-974px,-600px) rotate(-1.6deg) scale(1,.1)'}],F,fly,'linear').onfinish=()=>show(slab,false);
    A(carry,[{opacity:0,transform:'translate(1000px,640px) scale(.3)'},{opacity:1,transform:'translate(975px,560px) scale(1)',offset:.22,easing:'cubic-bezier(.5,0,.8,.5)'},{opacity:1,transform:'translate(1010px,556px) rotate(9deg)',offset:.36,easing:'cubic-bezier(.6,0,.7,.7)'},{opacity:1,transform:'translate(420px,262px) rotate(-22deg) scale(1.15)',offset:.68,easing:'cubic-bezier(.3,.3,.4,1)'},{opacity:1,transform:'none'}],F+240,fly-240,'linear');
@@ -533,13 +561,11 @@ const S3={n:6,set(b){show(c3,b===0);show($('#h3s'),b===1);show($('#h3'),b===2);s
    $$('#h3s div').forEach((d,i)=>A(d,[{opacity:0,transform:'translateX(-150px)'},{opacity:1,transform:'none'}],850,land+[250,370,1150,1270][i]));
    A($('#s3 .tag'),[{opacity:0},{opacity:1}],500,land+500);}
   if(b===2){const s=$('#h3s');show(s,true);$$('#h3s div').forEach((d,i)=>A(d,[{opacity:1,transform:'none'},{opacity:0,transform:'translateX(150px)'}],480,i*60,'ease-in'));later(()=>show(s,false),720);
-   $$('#h3 div').forEach((d,i)=>A(d,[{opacity:0,transform:'translateX(-150px)'},{opacity:1,transform:'none'}],850,[640,760,1700,1820][i]));}
-  if(b===3){const s=$('#h3');show(s,true);$$('#h3 div').forEach((d,i)=>A(d,[{opacity:1,transform:'none'},{opacity:0,transform:'translateX(150px)'}],480,i*60,'ease-in'));later(()=>show(s,false),720);
    $$('#h3g div').forEach((d,i)=>A(d,[{opacity:0,transform:'translateX(-150px)'},{opacity:1,transform:'none'}],850,[640,760,900,1020][i]));
    show(tick,true);A(tick,[{opacity:1,transform:'translateY(96px) rotate(-1.6deg)'},{opacity:1,transform:'translateY(130px) rotate(-1deg)',offset:.22},{opacity:1,transform:'translateY(-1000px) rotate(5deg)'}],900,60,'cubic-bezier(.5,0,.8,.6)').onfinish=()=>show(tick,false);
    A($('#sug .hd .mark'),[{transform:'translate(-707px,30px) scale(1.7)'},{transform:'translate(-330px,120px) scale(1.5) rotate(24deg)',offset:.45},{transform:'none'}],1000,250,IO);
    pop($('#sug .hd div:last-child'),1150,24);bxIn(0,1450);type($('#sx'),1850,30);return;}
-  if(b===4||b===5)bxIn(b-3,80);
+  if(b===3||b===4)bxIn(b-2,80);
  }};
 function resetC3(){m3.forEach(m=>m.style.visibility='');}
 
@@ -552,7 +578,7 @@ const circ=(R,Y=0)=>path([...Array(300)].map((_,i)=>proj(Math.cos(i*Math.PI/150)
 $('#slots').innerHTML=`<defs><radialGradient id="pan" cx=".38" cy=".25" r=".9"><stop offset="0" stop-color="#0b4a69"/><stop offset=".6" stop-color="#04304a"/><stop offset="1" stop-color="#022338"/></radialGradient><linearGradient id="rim" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#e9f7ff"/><stop offset=".45" stop-color="#6fa9c4"/><stop offset=".75" stop-color="#2c6886"/><stop offset="1" stop-color="#bfe3f3"/></linearGradient><filter id="bl" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="22"/></filter></defs>
 <path d="${circ(1.13)}" transform="translate(16 46)" fill="#00131f" opacity=".5" filter="url(#bl)"/><path d="${circ(1.135)}" fill="url(#rim)"/><path d="${circ(1.12)}" fill="#0a3f5b"/><path d="${circ(1.085)}" fill="url(#pan)"/>`+[5,4,3,2,1,0].map(k=>`<path class="sl" data-k="${k}" d="${wedge(k)}" fill="#001a2a" fill-opacity=".30" stroke="#9fd0e6" stroke-opacity=".16" stroke-width="3" stroke-linejoin="round"/>`).join('')+'';
 $('#askS').innerHTML=`<path id="ask" d="${wedge(0,.95,.13,.035)}" fill="#fff" fill-opacity=".10" stroke="#fff" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="0.1 25"/>`;
-const ORD=[5,4,3,2,1,0],IT=['עונה, אוספת פרטים ומעבירה אליכם עם סיכום','עונה על מבצעים וממליצה על ארוחה','תיקח הזמנות בעצמה','תראה איפה השליח בזמן אמת','תפצה, עד גבול שייקבע','ומה אתם הייתם מוסיפים?'];
+const ORD=[5,4,3,2,1,0],IT=['מזהה את ההזמנה, עונה ומעבירה אליכם עם סיכום','עונה על מבצעים וממליצה על ארוחה','תיקח הזמנות בעצמה','תראה איפה השליח בזמן אמת','תפצה, עד גבול שייקבע','ומה אתם הייתם מוסיפים?'];
 const gly=k=>{const p=a=>[21+19*Math.cos(a),21+19*Math.sin(a)*.86],c=k*Math.PI/3;const [a,b]=[p(c-.5),p(c+.5)];return `<svg viewBox="0 0 42 42"><ellipse cx="21" cy="21" rx="19" ry="16.4" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.5"/><path d="M21 21L${a}A19 16.4 0 0 1 ${b}Z" fill="#ffc957"/></svg>`;};
 $('#list').innerHTML=`<div id="g1"><div class="k now">היום</div><div class="it">${gly(5)}<div>${IT[0]}</div></div><div class="it">${gly(4)}<div>${IT[1]}</div></div></div><div id="g2"><div class="k nxt">בהמשך</div>${IT.slice(2).map((t,i)=>`<div class="it">${gly(ORD[i+2])}<div>${t}</div></div>`).join('')}</div>`;
 const its=$$('.it'),pz=$$('#pie img');const w1=$('#w1'),w2=$('#w2');
@@ -640,7 +666,7 @@ const N3={n:6,set(b){cam.style.transform=VW(camAt(b));trs.forEach((t,i)=>show(t,
  };
 
 /* ---------- 5: who wrote it ---------- */
-const QS=[['אני מבינה, וחשוב לי שזה יטופל 🙏🏻','',1,0],['דיברתי עם הסניף, והפיצה החדשה שלך כבר בתנור 😊','לדבר עם הסניף? את זה רק אתם יודעים.',0,1],['ראיתי שחסרו לך שני דיפ שום. הטיפול בזה כבר אצלי.','Domi הציעה, הנציג שלח.',1,1]];
+const QS=[['אני מבינה, וחשוב לי שזה יטופל 🙏🏻','',1,0],['דיברתי עם הסניף, והפיצה החדשה שלך כבר בתנור 😊','לדבר עם הסניף? את זה רק אתם יודעים.',0,1],['קראתי את כל השיחה 🙏🏻 לא צריך להסביר שוב.','Domi הציעה, הנציג שלח.',1,1]];
 $('#says').innerHTML=QS.map(([q,s])=>`<div class="say"><div class="bub"><span>${q}</span></div></div><div class="sub" dir="rtl">\u200f${s}</div>`).join('');
 const says=$$('.say'),subs=$$('#says .sub'),onR=$('#onR'),onL=$('#onL'),hD=$('#aD .hot'),hN=$('#aN .hot'),dD=$('#aD .dim'),dN=$('#aN .dim');
 const N5={n:6,gate:b=>b%2===0,set(b){const r=b>>1,a=b%2,[,,D,M]=QS[r];says.forEach((e,i)=>show(e,i===r));subs.forEach((e,i)=>show(e,a&&i===r));const d=a&&D,m=a&&M;for(const [e,v] of [[onR,d],[hD,d],[onL,m],[hN,m]])show(e,v);show(dD,!d);show(dN,!m);const w=a&&D&&M;show($('#both'),w);$('#aD').style.transform=w?'translateX(64px)':'';$('#aN').style.transform=w?'translateX(-64px)':'';},
@@ -659,7 +685,7 @@ const N5={n:6,gate:b=>b%2===0,set(b){const r=b>>1,a=b%2,[,,D,M]=QS[r];says.forEa
  };
 
 /* ---------- 7: go on from the same point ---------- */
-const SW=[['היי, איך אפשר לעזור?','היי, אני [שם הנציג] 😊 ראיתי שחסרו לך שני דיפ שום. הטיפול בזה כבר אצלי.'],['מה קרה?','קראתי מה שכתבת על הפיצה שהגיעה שרופה, ואני על זה.'],['אפשר לשלוח תמונה?','ראיתי את התמונה ששלחת, תודה 🙏🏻']];
+const SW=[['היי, איך אפשר לעזור?','היי, אני [שם הנציג] 😊 ראיתי שההזמנה שלך מתעכבת, ואני על זה.'],['מה קרה?','קראתי מה שכתבת על הפיצה השרופה. זה בטיפול שלי.'],['אפשר לשלוח תמונה?','ראיתי את התמונה ששלחת, תודה 🙏🏻']];
 $('#rows').innerHTML=SW.map(([o,n],i)=>{const h=`<div class="pp"><div class="lab">במקום</div><div class="tx7">${o}</div></div>`;return`<div class="row" style="top:${222+i*234}px"><div class="trace"></div><div class="nw"><div class="lab">עדיף</div><div class="tx7">${n}</div></div><div class="strip" style="transform:rotate(${[-.7,.55,-.4][i]}deg)"><div class="up" style="position:absolute;inset:0">${h}</div><div class="dn" style="position:absolute;inset:0" aria-hidden="true">${h}</div></div></div>`;}).join('');
 const strips=$$('.strip'),nws=$$('.nw'),cut=$('#cut');
 const N7={n:4,set(b){strips.forEach((s,i)=>show(s,i>=b));nws.forEach((s,i)=>show(s,i<b));},
@@ -712,14 +738,31 @@ const N10={n:4,set(b){const h=$('#n10h');show(h,b<3);h.style.transform=b===0?'no
   $$('#lidin div').forEach((e,i)=>A(e,[{opacity:0,transform:'translateY(46px)'},{opacity:1,transform:'none'}],1000,4300+i*560));}
  };
 
+/* ---------- 11: the closing ---------- */
+const CF=(()=>{let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647,o=[];while(o.length<64){const x=40+r()*1840,y=30+r()*880,z=16+r()*34;if(x>330&&x<1590&&y>20&&y<910)continue;o.push([x,y,z,['#fff','#ffc957','#e31837','#2a9bd0','#fff'][o.length%5]]);}return o;})();
+$('#e11c').innerHTML=CF.map(([x,y,z,c])=>`<i style="left:${x-z/2}px;top:${y-z/2}px;width:${z}px;height:${z}px;background:${c};box-shadow:0 6px 12px rgba(0,0,0,.3)"></i>`).join('');
+const cfs=$$('#e11c i');
+const UPM='translateY(-216px) scale(.52)',UPY='translateY(-290px) scale(.55)';
+const N11={n:3,set(b){show($('#e11s'),b>0);show($('#e11c'),b>0);show($('#e11g'),b===2);show($('#e11d'),b===0);$('#e11m').style.transform=b?UPM:'';$('#e11y').style.transform=b?UPY:'';},
+ play(b,ent){
+  if(b===0){const d=ent?650:0,H=['#e11b','#e11m','#e11d'],R=['#e11r','#e11p','#e11y'];
+   for(const [L,x] of [[H,-1000],[R,1000]])for(const q of L)A($(q),[{transform:`translateX(${x}px)`,easing:'cubic-bezier(.6,0,.9,.6)'},{transform:'none',offset:.62},{transform:`translateX(${x*.018}px)`,offset:.78},{transform:'none'}],1150,d,'linear');
+   A($('#e11m'),[{rotate:'-200deg'},{rotate:'0deg'}],1400,d,OUT);return;}
+  if(b===1){A($('#e11m'),[{transform:'none'},{transform:UPM}],600,0,IO);A($('#e11y'),[{transform:'none'},{transform:UPY}],600,0,IO);
+   A($('#e11s'),[{opacity:0,transform:'rotate(-20deg) scale(2.8)',easing:'cubic-bezier(.5,0,.9,.5)'},{opacity:1,transform:'rotate(-3deg) scale(.94)',offset:.6},{opacity:1,transform:'rotate(-3deg)'}],700,300,'linear');
+   for(const q of ['#e11b','#e11r'])A($(q),[{transform:'none'},{transform:'translateY(10px)',offset:.25},{transform:'translateY(-4px)',offset:.6},{transform:'none'}],340,520);
+   cfs.forEach((e,i)=>{const [x,y]=CF[i],dx=960-x,dy=470-y;A(e,[{opacity:0,transform:`translate(${dx}px,${dy}px) scale(.2)`},{opacity:1,transform:`translate(${dx*.35}px,${dy*.35-90}px) scale(1.25)`,offset:.4},{opacity:1,transform:'none'}],1100+(i%7)*90,520,'cubic-bezier(.15,.8,.3,1)');});return;}
+  pop($('#e11g'),100,70,900);}
+ };
+
 /* ---------- deck ---------- */
-const SL=[S1,N2,N3,S2,N5,S3,N7,N8,S4,N10],sec=['#s1','#n2','#n3','#s2','#n5','#s3','#n7','#n8','#s4','#n10'].map(q=>$(q)),LAST=SL.length-1;
-const STG=[0,0,1,2,2,3,3,4,4,4],LIGHT=[0,0,1,0,0,0,0,1,0,0];
+const SL=[S1,N2,N3,S2,N5,S3,N7,N8,S4,N10,N11],sec=['#s1','#n2','#n3','#s2','#n5','#s3','#n7','#n8','#s4','#n10','#n11'].map(q=>$(q)),LAST=SL.length-1;
+const STG=[0,0,1,2,2,3,3,4,4,4,4],LIGHT=[0,0,1,0,0,0,0,1,0,0,0];
 const posOf=(s,b)=>{const g=STG[s],a=STG.indexOf(g),n=STG.filter(x=>x===g).length;return g+(s-a+(b+1)/SL[s].n)/n;};
 /* reading time after each beat has finished moving (ms) */
-const HOLD=[[900,1900,2200],[1700,2100,3000],[1100,2300,3000,2100,2000,2600],[1300,1700,1700,3400],[4200,2200,4600,3200,4600,3600],[1100,4200,3400,2600,3400,4200],[2300,3500,2800,2700],[3000,1700,1700,2100,2800],[2300,2300,1900,1900,2100,2900,4600],[1700,2600,2900,5000]];
+const HOLD=[[900,1900,2200],[1700,2100,3000],[1100,2300,3000,2100,2000,2600],[1500,1900,2600,3600],[4200,2200,4600,3200,4600,3600],[1100,4400,3000,3800,4200],[2300,3500,2800,2700],[3000,1700,1700,2100,2800],[2300,2300,1900,1900,2100,2900,4600],[1700,2600,2900,4200],[1500,1700,5000]];
 /* with reduced motion nothing moves, so the time the movement took is given back for reading */
-const STILL=[[0,1500,600],[600,6500,900],[400,2200,3200,1800,1500,600],[600,3800,3800,6500],[1200,600,900,900,900,1200],[1500,2500,1500,2800,900,900],[1800,1800,1500,1200],[2000,700,800,600,900],[700,500,500,500,500,500,1500],[700,2200,1200,2500]];
+const STILL=[[0,1500,600],[600,6500,900],[400,2200,3200,1800,1500,600],[1500,3800,6500,900],[1200,600,900,900,900,1200],[1500,2500,2800,900,900],[1800,1800,1500,1200],[2000,700,800,600,900],[700,500,500,500,500,500,1500],[700,2200,1200,2500],[600,700,700]];
 let cs=-1,cb=0,scale=1,mode='',waiting=false,ended=false,settled=-1,lastTap=0,tPos=-1;
 const track0=(s,b)=>!(s===0&&b<2);
 
@@ -733,6 +776,7 @@ const cross={
 '3>4'(){const e=sec[3];e.classList.add('on');e.style.zIndex=6;e.style.transformOrigin='0 0';A(e,[{transform:'none',opacity:1},{transform:'translate(1006px,505px) scale(.43,.31)',opacity:1,offset:.78},{transform:'translate(1006px,505px) scale(.43,.31)',opacity:0}],1100,0,IO).onfinish=()=>{e.classList.remove('on');};
  A(sec[4],[{transform:'scale(2.1)'},{transform:'none'}],1050,0,IO).effect.target.style.transformOrigin='1500px 690px';},
 '4>5'(){const e=sec[4];e.classList.add('on');A(sec[5],[{opacity:1},{opacity:1}],780).onfinish=()=>e.classList.remove('on');},
+'9>10'(){const e=sec[9];e.classList.add('on');sec[10].style.zIndex=6;sec[10].style.background='transparent';A(e,[{transform:'none'},{transform:'scale(1.35)'}],1500,0,'cubic-bezier(.5,0,.8,.5)').onfinish=()=>{e.classList.remove('on');sec[10].style.background='';};},
 '5>6'(){const e=sec[5];e.classList.add('on');sec[6].style.zIndex=6;A(sec[6],[{clipPath:'inset(0 0 0 960px)'},{clipPath:'inset(0 0 0 0px)'}],800,0,IO).onfinish=()=>e.classList.remove('on');},
 '6>7'(){const e=sec[6];e.classList.add('on');e.style.zIndex=6;e.style.transformOrigin='100% 50%';A(e,[{transform:'perspective(2600px) rotateY(0deg)'},{transform:'perspective(2600px) rotateY(-94deg)'}],1150,0,'cubic-bezier(.6,0,.4,1)').onfinish=()=>e.classList.remove('on');A(sec[7],[{filter:'brightness(.45)'},{filter:'brightness(1)'}],1100,150);},
 '7>8'(){const e=sec[7];e.classList.add('on');e.style.zIndex=6;A(e,[{transform:'none'},{transform:'translateX(1920px)'}],800,0,IO).onfinish=()=>e.classList.remove('on');},
